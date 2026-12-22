@@ -78,7 +78,7 @@ Danny-s-dinner-sql-challenge/
 
 ## 🔗 Project Links
 
-**SQL Script:** [View SQL Queries](SQL_Danny's_dinner.sql)
+**SQL Script:** [View SQL Queries] 
 
 **Original Challenge:** [8 Week SQL Challenge – Danny's Diner](https://8weeksqlchallenge.com/case-study-1/)
 
