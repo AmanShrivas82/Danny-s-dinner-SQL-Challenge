@@ -78,7 +78,7 @@ Danny-s-dinner-sql-challenge/
 
 ## 🔗 Project Links
 
-**SQL Script:** [ https://github.com/AmanShrivas82/Danny-s-dinner-SQL-Challenge/blob/main/SQL_Danny's_dinner_Case_Study.sql] 
+**SQL Script:** [View SQL Queries] 
 
 **Original Challenge:** [8 Week SQL Challenge – Danny's Diner](https://8weeksqlchallenge.com/case-study-1/)
 
@@ -90,7 +90,7 @@ Aspiring Data Analyst
 
 Skills: SQL | Excel | Power BI | Python | Tableau
 
-[GitHub Profile] https://github.com/AmanShrivas82
+GitHub Profile
 
 ---
 
