@@ -90,7 +90,7 @@ Aspiring Data Analyst
 
 Skills: SQL | Excel | Power BI | Python | Tableau
 
-GitHub Profile https://github.com/AmanShrivas82
+GitHub Profile  View Profile
 
 ---
 
